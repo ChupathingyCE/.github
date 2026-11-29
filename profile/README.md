@@ -39,53 +39,25 @@
 <img src="danger-canyon.jpg" width="49%" alt="Danger Canyon, a Halo PC map">
 </p>
 
-### Play
+Chupathingy plays Halo: Combat Evolved on computers, phones and consoles, all in the same online games. We want it to be the best place to play Halo content: Xbox, Halo PC, Custom Edition, MCC's Workshop and the community's mods. All from your own copy.
 
-1. Download Chupathingy for your computer or phone.
-2. Start it and point it at your own copy of Halo: Combat Evolved.
-3. Open Multiplayer, then Online Games, and pick a game.
-
-Our servers are up around the clock, next to the ones the community runs.
-
-### What you get
-
-- The campaign, split screen, System Link and online play.
-- Xbox maps, plus Halo PC, Custom Edition, HaloMD and MCC Workshop maps. Missing Custom Edition maps download for you.
-- Friends, parties, clans and voice chat in the Delta Guide.
-- The Xbox menus, with the settings people kept asking for.
-- Controller layouts, Bumper Jumper included, and high-res HUD and text.
-- Carnage reports, medals and service records on the site.
-- Dedicated servers anyone can run.
-
-Everything extra is optional. By default, it plays like Halo.
-
-### Projects
+### Repositories
 
 | | |
 | --- | --- |
-| [chupathingyce](https://github.com/ChupathingyCE/chupathingyce) | The game for Windows, Mac, Linux (Steam Deck too), Android and FreeBSD, plus the dedicated server. |
-| [warthog-xbox](https://github.com/ChupathingyCE/warthog-xbox) | The original Xbox. Test builds. |
-| [warthog-360](https://github.com/ChupathingyCE/warthog-360) | The Xbox 360. Test builds. |
-| [warthog-wiiu](https://github.com/ChupathingyCE/warthog-wiiu) | The Wii U. Test builds. |
-| [warthog-switch](https://github.com/ChupathingyCE/warthog-switch) | The Nintendo Switch, by thelinkin3000. Test builds. |
-| [warthog-ps3](https://github.com/ChupathingyCE/warthog-ps3) | The PlayStation 3, by Mayo1970. Work in progress. |
-| Community ports | PSP, PS Vita, PS4, PS5, Xbox Series (UWP), Steam Link, iPhone, iPad and Apple TV, made by other developers. They play in the same games. |
-| [stats.chupathingy.org](https://stats.chupathingy.org) | The game list, carnage reports, service records and leaderboards. |
+| [chupathingyce](https://github.com/ChupathingyCE/chupathingyce) | The game (Windows, Mac, Linux, Android, FreeBSD) and the dedicated server. Start here. |
+| [chupathingy32](https://github.com/ChupathingyCE/chupathingy32) | 32-bit and older hardware, and the Steam Link |
+| [warthog-xbox](https://github.com/ChupathingyCE/warthog-xbox), [warthog-360](https://github.com/ChupathingyCE/warthog-360), [warthog-wiiu](https://github.com/ChupathingyCE/warthog-wiiu) | Original Xbox, Xbox 360 and Wii U (test builds) |
+| [warthog-switch](https://github.com/ChupathingyCE/warthog-switch) | Nintendo Switch, by thelinkin3000 |
+| [warthog-ps3](https://github.com/ChupathingyCE/warthog-ps3) | PlayStation 3, by Mayo1970 (work in progress) |
+| [halo-ce-vita](https://github.com/ChupathingyCE/halo-ce-vita) | PS Vita, by BirchWood |
+| [Sierra-III](https://github.com/ChupathingyCE/Sierra-III) | PSP, by Sheepdog01 |
+| [warthog-UWP](https://github.com/ChupathingyCE/warthog-UWP) | Xbox Series in Developer Mode, by ReviveMe |
+| [delta-spec](https://github.com/ChupathingyCE/delta-spec), [delta-server](https://github.com/ChupathingyCE/delta-server) | Delta, the open network layer any Halo port can speak, and a server to run your own |
+| [map-index](https://github.com/ChupathingyCE/map-index) | The signed map index behind [maps.chupathingy.org](https://maps.chupathingy.org) |
 
-The consoles play online with everyone else. Every build needs your own copy of the game.
-
-### Where it came from
-
-Chupathingy is a port of the Halo: Combat Evolved decompilation. It started as a fork of OpenCE, and it still plays with OpenCE players when the versions match.
-
-### Get involved
-
-Bug reports, ideas, maps, mods and pull requests are welcome. Start on the [Discord](https://discord.gg/chupathingy) or in the game's [issues](https://github.com/ChupathingyCE/chupathingyce/issues).
-
-### Support the servers
-
-Chupathingy is free and always will be. Support through [Ko-fi](https://ko-fi.com/milenko) pays for the site and the servers. If you want to support a specific developer or port, ask them directly. They may not be part of our community.
+Most of our issues are plans, not bugs: the [project board](https://github.com/orgs/ChupathingyCE/projects/1) is our roadmap, in the open. Come say hi on [Discord](https://discord.gg/chupathingy). [Ko-fi](https://ko-fi.com/milenko) and [Patreon](https://www.patreon.com/c/chupathingy) pay for the site and the servers.
 
 ---
 
-<sub>Chupathingy is an unofficial fan project. It isn't affiliated with or endorsed by Microsoft, Xbox Game Studios, Bungie or Halo Studios. Halo is a trademark of Microsoft. Platform names and logos are trademarks of their owners, used only to identify platforms. Logos from Simple Icons (CC0) and Wikimedia Commons. No game files are included: you bring your own copy.</sub>
+<sub>Chupathingy is an unofficial fan project. It isn't affiliated with or endorsed by Microsoft, Xbox Game Studios, Bungie or Halo Studios. Halo is a trademark of Microsoft. Platform names and logos are trademarks of their owners, used only to identify platforms. Logos from Simple Icons (CC0) and Wikimedia Commons. No game files are included: you bring your own copy. Chupathingy began as a fork of OpenCE in October 2026.</sub>
