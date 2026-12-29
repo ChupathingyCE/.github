@@ -51,7 +51,7 @@ Chupathingy plays Halo: Combat Evolved on computers, phones and consoles, all in
 | [warthog-switch](https://github.com/ChupathingyCE/warthog-switch) | Nintendo Switch, by thelinkin3000 |
 | [warthog-ps3](https://github.com/ChupathingyCE/warthog-ps3) | PlayStation 3, by Mayo1970 (work in progress) |
 | [halo-ce-vita](https://github.com/ChupathingyCE/halo-ce-vita) | PS Vita, by BirchWood |
-| [Sierra-III](https://github.com/ChupathingyCE/Sierra-III) | PSP, by Sheepdog01 |
+| Sierra-III | PSP, by Sheepdog01 (in development, not public yet) |
 | [warthog-UWP](https://github.com/ChupathingyCE/warthog-UWP) | Xbox Series in Developer Mode, by ReviveMe |
 | [delta-spec](https://github.com/ChupathingyCE/delta-spec), [delta-server](https://github.com/ChupathingyCE/delta-server) | Delta, the open network layer any Halo port can speak, and a server to run your own |
 | [map-index](https://github.com/ChupathingyCE/map-index) | The signed map index behind [maps.chupathingy.org](https://maps.chupathingy.org) |
